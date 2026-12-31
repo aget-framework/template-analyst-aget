@@ -16,7 +16,7 @@ The Analyst archetype turns **data into actionable insights**. Unlike generic da
 
 **For evaluators**: If you need an AI that can analyze data methodically and communicate findings clearly to different audiences, the Analyst archetype brings analytical rigor to your workflow.
 
-**Domain knowledge that compounds**: Analyst agents build persistent understanding of your data landscape — recurring patterns, baseline metrics, and reporting conventions. Unlike tools that start fresh each session, your agent accumulates analytical context that makes each analysis more focused and each report more insightful.
+**Domain knowledge in files**: What an agent records goes into plain files that you can read and correct, so that a later session can use it. Whether those records are right is for you to judge.
 
 ---
 
@@ -104,7 +104,6 @@ In your CLI agent:
 | **Pattern detection** | Manual queries | Automated trend and anomaly identification |
 | **Reporting** | Raw exports | Audience-tailored reports with context |
 | **Vocabulary** | Ad-hoc | Formal ontology (Dataset, Metric, Trend) |
-| **Domain memory** | Starts fresh each session | Accumulates analytical expertise over time |
 
 ---
 
